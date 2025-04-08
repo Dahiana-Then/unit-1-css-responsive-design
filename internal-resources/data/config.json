@@ -4,8 +4,8 @@
     "name": "modular-curriculum-all-courses"
   },
   "repo": {
-    "friendlyName": "Intro to CSS",
-    "name": "intro-to-css",
+    "friendlyName": "Intro to HTML",
+    "name": "intro-to-html",
     "type": "Lesson"
   },
   "courses": [
@@ -13,12 +13,6 @@
       "name": "fallback",
       "logoUrl": "",
       "microlessons": [
-        {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "videoUrl": ""
-        },
         {
           "friendlyName": "Concepts",
           "dirName": "concepts",
@@ -32,49 +26,142 @@
           "videoUrl": ""
         },
         {
-          "friendlyName": "The Box Model",
-          "dirName": "box-model",
+          "friendlyName": "The File System",
+          "dirName": "the-file-system",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Common Properties",
-          "dirName": "common-properties",
+          "friendlyName": "Navigating the File System",
+          "dirName": "navigating-the-file-system",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Selectors",
-          "dirName": "selectors",
+          "friendlyName": "Manipulating the File System",
+          "dirName": "manipulating-the-file-system",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Multiple Stylesheets",
-          "dirName": "multiple-stylesheets",
+          "friendlyName": "The Shell",
+          "dirName": "the-shell",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Variables",
-          "dirName": "variables",
+          "friendlyName": "What Is a Command",
+          "dirName": "what-is-a-command",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Shorthand Properties",
-          "dirName": "shorthand-properties",
+          "friendlyName": "The man Command",
+          "dirName": "the-man-command",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "History of CSS",
-          "dirName": "history",
+          "friendlyName": "Flags",
+          "dirName": "flags",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Tree",
+          "dirName": "tree",
           "type": "Content",
           "videoUrl": ""
         }
       ],
-      "isHeaderShown": false,
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "fws",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Fundamentals",
+          "dirName": "fundamentals",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "The File System",
+          "dirName": "the-file-system",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Navigating the File System",
+          "dirName": "navigating-the-file-system",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Manipulating the File System",
+          "dirName": "manipulating-the-file-system",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "The Shell",
+          "dirName": "the-shell",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "What Is a Command",
+          "dirName": "what-is-a-command",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "The man Command",
+          "dirName": "the-man-command",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Flags",
+          "dirName": "flags",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Tree",
+          "dirName": "tree",
+          "type": "Content",
+          "videoUrl": ""
+        }
+      ],
+      "isHeaderShown": true,
       "isHeaderModuleNavShown": true,
       "isHeaderHomeNavShown": true,
       "isHeaderMicrolessonNavShown": true,
@@ -101,12 +188,6 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
           "friendlyName": "Concepts",
           "dirName": "concepts",
           "type": "Content",
@@ -119,49 +200,55 @@
           "videoUrl": ""
         },
         {
-          "friendlyName": "The Box Model",
-          "dirName": "box-model",
+          "friendlyName": "The File System",
+          "dirName": "the-file-system",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Common Properties",
-          "dirName": "common-properties",
+          "friendlyName": "Navigating the File System",
+          "dirName": "navigating-the-file-system",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Selectors",
-          "dirName": "selectors",
+          "friendlyName": "Manipulating the File System",
+          "dirName": "manipulating-the-file-system",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Multiple Stylesheets",
-          "dirName": "multiple-stylesheets",
+          "friendlyName": "The Shell",
+          "dirName": "the-shell",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Variables",
-          "dirName": "variables",
+          "friendlyName": "What Is a Command",
+          "dirName": "what-is-a-command",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Shorthand Properties",
-          "dirName": "shorthand-properties",
-          "type": "Level Up content",
+          "friendlyName": "The man Command",
+          "dirName": "the-man-command",
+          "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "History of CSS",
-          "dirName": "history",
-          "type": "Level Up content",
+          "friendlyName": "Flags",
+          "dirName": "flags",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Tree",
+          "dirName": "tree",
+          "type": "Content",
           "videoUrl": ""
         }
       ],
-      "isHeaderShown": true,
+      "isHeaderShown": false,
       "isHeaderModuleNavShown": true,
       "isHeaderHomeNavShown": true,
       "isHeaderMicrolessonNavShown": true,

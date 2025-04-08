@@ -2,13 +2,6 @@ import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/univer
 
 // Add microlessons here, in the order they should be delivered
 
-setup = new Template.Microlesson {
-  friendlyName = "Setup"
-  dirName = "setup"
-  type = "Content"
-  videoUrl = ""
-}
-
 concepts = new Template.Microlesson {
   friendlyName = "Concepts"
   dirName = "concepts"
@@ -23,51 +16,51 @@ fundamentals = new Template.Microlesson {
   videoUrl = ""
 }
 
-boxModel = new Template.Microlesson {
-  friendlyName = "The Box Model"
-  dirName = "box-model"
+theFileSystem = new Template.Microlesson {
+  friendlyName = "The File System"
+  dirName = "the-file-system"
   type = "Content"
   videoUrl = ""
 }
 
-commonProperties = new Template.Microlesson {
-  friendlyName = "Common Properties"
-  dirName = "common-properties"
+navigatingTheFileSystem = new Template.Microlesson {
+  friendlyName = "Navigating the File System"
+  dirName = "navigating-the-file-system"
   type = "Content"
   videoUrl = ""
 }
 
-selectors = new Template.Microlesson {
-  friendlyName = "Selectors"
-  dirName = "selectors"
+manipulatingTheFileSystem = new Template.Microlesson {
+  friendlyName = "Manipulating the File System"
+  dirName = "manipulating-the-file-system"
   type = "Content"
   videoUrl = ""
 }
 
-multipleStylesheets = new Template.Microlesson {
-  friendlyName = "Multiple Stylesheets"
-  dirName = "multiple-stylesheets"
+theShell = new Template.Microlesson {
+  friendlyName = "The Shell"
+  dirName = "the-shell"
   type = "Content"
   videoUrl = ""
 }
 
-variables = new Template.Microlesson {
-  friendlyName = "Variables"
-  dirName = "variables"
+whatIsACommand = new Template.Microlesson {
+  friendlyName = "What Is a Command"
+  dirName = "what-is-a-command"
   type = "Content"
   videoUrl = ""
 }
 
-shorthandProperties = new Template.Microlesson {
-  friendlyName = "Shorthand Properties"
-  dirName = "shorthand-properties"
+theManCommand = new Template.Microlesson {
+  friendlyName = "The man Command"
+  dirName = "the-man-command"
   type = "Content"
   videoUrl = ""
 }
 
-history = new Template.Microlesson {
-  friendlyName = "History of CSS"
-  dirName = "history"
+flags = new Template.Microlesson {
+  friendlyName = "Flags"
+  dirName = "flags"
   type = "Content"
   videoUrl = ""
 }

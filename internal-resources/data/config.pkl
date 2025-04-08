@@ -12,9 +12,9 @@ import "microlessons.pkl" as mls
 
 repo {
   // This name is shown in the header nav to navigate users home
-  friendlyName = "Intro to CSS"
+  friendlyName = "Intro to the CLI"
   // This must match the repo name as it appears on GitHub exactly
-  name = "intro-to-css"
+  name = "intro-to-the-cli"
   type = "Lesson"
 }
 
@@ -23,34 +23,59 @@ courses {
     name = "fallback"
     microlessons {
       // add microlessons here, in the order they should be delivered
-      mls.setup
       mls.concepts
       mls.fundamentals
-      mls.boxModel
-      mls.commonProperties
-      mls.selectors
-      mls.multipleStylesheets
-      mls.variables
-      mls.shorthandProperties
-      mls.history
+      mls.theFileSystem
+      mls.navigatingTheFileSystem
+      mls.manipulatingTheFileSystem
+      mls.theShell
+      mls.whatIsACommand
+      mls.theManCommand
+      mls.flags
+    }
+  }
+  new {
+    name = "fws"
+    microlessons {
+      // add microlessons here, in the order they should be delivered
+      mls.concepts
+      mls.fundamentals
+      mls.theFileSystem
+      mls.navigatingTheFileSystem
+      mls.manipulatingTheFileSystem
+      (mls.theShell) {
+        type = "Level Up content"
+      }
+      (mls.whatIsACommand) {
+        type = "Level Up content"
+      }
+      (mls.theManCommand) {
+        type = "Level Up content"
+      }
+      (mls.flags) {
+        type = "Level Up content"
+      }
     }
   }
   new {
     name = "seb"
     microlessons {
       // add microlessons here, in the order they should be delivered
-      mls.setup
       mls.concepts
       mls.fundamentals
-      mls.boxModel
-      mls.commonProperties
-      mls.selectors
-      mls.multipleStylesheets
-      mls.variables
-      (mls.shorthandProperties) {
+      mls.theFileSystem
+      mls.navigatingTheFileSystem
+      mls.manipulatingTheFileSystem
+      (mls.theShell) {
         type = "Level Up content"
       }
-      (mls.history) {
+      (mls.whatIsACommand) {
+        type = "Level Up content"
+      }
+      (mls.theManCommand) {
+        type = "Level Up content"
+      }
+      (mls.flags) {
         type = "Level Up content"
       }
     }
