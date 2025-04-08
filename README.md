@@ -22,9 +22,13 @@ This entry-level module on Cascading Style Sheets (CSS) is tailored for beginner
 | [Variables](./variables/README.md)                       | Introduction to CSS Variables: Implementing, inheriting, and modifying custom properties for efficient styling and rebranding. |
 | [Shorthand properties](./shorthand-properties/README.md) | CSS shorthand properties, set values for multiple sides.                                                                       |
 
+## Self Read
+
+📖 [Intro to CSS](https://www.w3schools.com/css/css_intro.asp)
 
 ## References
-
+- [CSS Validator](https://jigsaw.w3.org/css-validator/#validate_by_input)
+  
 📖 [Reference Materials](./references/README.md)
 
 ### Prerequisites
