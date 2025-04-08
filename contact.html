@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - HTML Tutorial Course</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Georgia, serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            border-bottom: 5px solid #e74c3c;
+        }
+
+        h1 {
+            font-family: Arial, sans-serif;
+            font-size: 28px;
+            margin: 0;
+            padding: 10px 0;
+        }
+
+        h1 img {
+            vertical-align: middle;
+            margin-right: 10px;
+            border: 2px solid #fff;
+            border-radius: 50%;
+        }
+
+        /* Navigation Styles */
+        nav {
+            margin-top: 15px;
+        }
+
+        nav ul {
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px;
+        }
+
+        nav a:hover {
+            color: #e74c3c;
+            border-bottom: 2px solid #e74c3c;
+        }
+
+        /* Main Content Styles */
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Form Styles */
+        fieldset {
+            border: 2px solid #e0e0e0;
+            padding: 20px;
+            margin-bottom: 30px;
+            background-color: #f8f9fa;
+        }
+
+        legend {
+            color: #2c3e50;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        form div {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            margin-top: 5px;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus {
+            border-color: #2c3e50;
+            background-color: #f0f0f0;
+        }
+
+        button {
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c0392b;
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            margin-top: 30px;
+            border: 2px solid #2c3e50;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #e0e0e0;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><img src="https://i.pravatar.cc/50" alt="Course Icon"> HTML Tutorial Course</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Us</h2>
+        <p>Have questions about our HTML tutorial course? Fill out the form below to get in touch with our team.</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Contact Information</legend>
+                
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div>
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <div>
+                    <button type="submit">Submit</button>
+                </div>
+            </fieldset>
+        </form>
+        
+        <table border="1" cellspacing="0" cellpadding="10">
+            <tr>
+                <th colspan="2">Other Ways to Contact Us</th>
+            </tr>
+            <tr>
+                <td><strong>Phone:</strong></td>
+                <td>(123) 456-7890</td>
+            </tr>
+            <tr>
+                <td><strong>Email:</strong></td>
+                <td>info@htmltutorial.example</td>
+            </tr>
+            <tr>
+                <td><strong>Address:</strong></td>
+                <td>123 Web Dev Street<br>HTML City, CSS 12345</td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 HTML Tutorial Course. All rights reserved.</p>
+    </footer>
+</body>
+</html> 
