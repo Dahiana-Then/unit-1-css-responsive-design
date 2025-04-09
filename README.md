@@ -1,6 +1,6 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">Intro to CSS</span>
+  <span class="headline">CSS Responsive Design</span>
 </h1>
 
 ## About
@@ -12,19 +12,15 @@ This entry-level module on Cascading Style Sheets (CSS) is tailored for beginner
 | Lesson                                                   | Skills                                                                                                                         |
 | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | [Setup](./setup/README.md)                               | Setting up the development environment.                                                                                        |
-| [Concepts](./concepts/README.md)                         | Fundamentals and advantages of CSS: styling, ensuring consistency, enhancing accessibility.                                    |
-| [History of CSS](./history/README.md)                    | History of CSS,impact on web development and browser compatibility.                                                            |
-| [Fundamentals](./fundamentals/README.md)                 | Basic CSS Syntax and Element Targeting: selectors, properties, values, and comments.                                           |
-| [Box Model](./box-model/README.md)                       | CSS Box Model: Content, Padding, Border, and Margin.                                                                           |
-| [Common Properties](./common-properties/README.md)       | Common CSS properties for text and color, font attributes and methods for specifying color values.                             |
-| [Selectors](./selectors/README.md)                       | Targeting specific elements with CSS element, id, class, and combinator selectors.                                             |
-| [Multiple Stylesheets](./multiple-stylesheets/README.md) | Use multiple stylesheets to organize and manage CSS code, order of precedence in stylesheet loading.                           |
-| [Variables](./variables/README.md)                       | Introduction to CSS Variables: Implementing, inheriting, and modifying custom properties for efficient styling and rebranding. |
-| [Shorthand properties](./shorthand-properties/README.md) | CSS shorthand properties, set values for multiple sides.                                                                       |
+| [Concepts](./concepts/README.md)                         | Fundamentals and advantages of CSS Responsive Design.                                                                         |
+| [Fundamentals](./fundamentals/README.md)                 | Understanding Viewports and Device Breakpoints, Mobile-First Design Principles.                
+| [Media Queries](./media-queries/README.md)               | Working with media queries to create responsive designs.                                                                         |                                |
+| [Flexbox](./flexbox/README.md)                           | Working with Flexbox to create responsive designs.                                                                         |                                |
+
 
 ## Self Read
 
-📖 [Intro to CSS](https://www.w3schools.com/css/css_intro.asp)
+📖 [CSS Flexible Box Layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ## References
 - [CSS Validator](https://jigsaw.w3.org/css-validator/#validate_by_input)
@@ -34,3 +30,4 @@ This entry-level module on Cascading Style Sheets (CSS) is tailored for beginner
 ### Prerequisites
 
 - Intro to HTML
+- Intro to CSS
