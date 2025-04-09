@@ -36,5 +36,24 @@ In this project, you will build a responsive photo gallery website that adapts t
 5. Set the main container as a flex container with wrap enabled.
 
 6. Configure the image container divs to grow but not shrink and should have a base of 300px wide.
+
+7. On landscape orientation and tablet and larger screens, the main container should have a dark background color like #222.
+
+9. On hover, the image should scale up to 1.1 times its original size. 
   
-7. Create a footer containing copyright text that matches the header's background color. The footer should be 100px tall on mobile devices and 120px tall on tablet and larger screens.
+8. Create a footer containing copyright text that matches the header's background color. The footer should be 100px tall on mobile devices and 120px tall on tablet and larger screens.
+
+## Sample
+
+![Portrait](./assets/portrait.png)
+![Landscape](./assets/landscape.png)
+
+## Submission
+
+- Push your code to the `main` branch.
+- Submit the URL of your GitHub repository to the course portal.
+
+
+## Plagiarism and use of AI
+
+We will be checking your code for plagiarism and use of AI. Please do not share your code with anyone else or use AI to write your code.
